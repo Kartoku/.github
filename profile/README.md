@@ -6,8 +6,8 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>Fürs Handy</h3>Karten mit der Kamera scannen, auch ganze Stapel. Ab Android 7.<br><br><b><a href="https://github.com/Kartoku/App/releases/latest/download/Kartoku.apk">App laden</a></b><br><a href="https://github.com/Kartoku/App">Mehr zur App</a></td>
-<td width="50%" valign="top"><h3>Für den PC</h3>Sammlung, Sets und Markt auf dem großen Bildschirm. Ab Windows 10.<br><br><b><a href="https://github.com/Kartoku/PC/releases/latest/download/Kartoku.exe">Programm laden</a></b><br><a href="https://github.com/Kartoku/PC">Mehr zum PC-Programm</a></td>
+<td width="50%" align="center"><br><img src="bilder/zeichen-handy.png" width="52" alt=""><h3>Fürs Handy</h3>Karte vor die Kamera halten, Preis sehen<br><br><a href="https://github.com/Kartoku/App/releases/latest/download/Kartoku.apk"><img src="bilder/knopf-handy.png" height="44" alt="App laden"></a><br><sub>Ab Android 7 · <a href="https://github.com/Kartoku/App">Mehr dazu</a></sub><br><br></td>
+<td width="50%" align="center"><br><img src="bilder/zeichen-pc.png" width="52" alt=""><h3>Für den PC</h3>Sammlung, Sets und Markt auf dem großen Bildschirm<br><br><a href="https://github.com/Kartoku/PC/releases/latest/download/Kartoku.exe"><img src="bilder/knopf-pc.png" height="44" alt="Programm laden"></a><br><sub>Ab Windows 10 · <a href="https://github.com/Kartoku/PC">Mehr dazu</a></sub><br><br></td>
 </tr>
 </table>
 
